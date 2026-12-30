@@ -235,33 +235,9 @@ body.page-leaving {
   }
 }
 
-/* Brilho especular dinâmico que segue o mouse */
+/* Superfície sem brilho circular seguindo o mouse (mantida classe por compatibilidade) */
 .specular-surface {
   position: relative;
-  --mx: 50%;
-  --my: 15%;
-  --glow-opacity: 0;
-}
-
-.specular-surface::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  background: radial-gradient(
-    260px circle at var(--mx) var(--my),
-    rgba(255, 255, 255, 0.56),
-    rgba(255, 255, 255, 0.14) 38%,
-    transparent 70%
-  );
-  opacity: var(--glow-opacity);
-  transition: opacity 280ms var(--ease-spring);
-  z-index: 2;
-}
-
-.specular-surface:hover::before {
-  --glow-opacity: 1;
 }
 
 /* ============================================================================

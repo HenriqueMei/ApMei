@@ -9,10 +9,12 @@
    basta colocar sua chave Pix entre as aspas abaixo.
    Se deixar vazio (""), apenas a imagem img/pix.png será exibida.
    ---------------------------------------------------------------------------- */
+const BASE_PATH = window.location.pathname.includes("/html/") ? "../" : "";
+
 const PIX_CONFIG = {
   chave: "", // Exemplo: "seuemail@exemplo.com" ou CPF/telefone/chave aleatória
   nomeRecebedor: "", // Exemplo: "Mei"
-  imagemPadrao: "img/pix.png",
+  imagemPadrao: `${BASE_PATH}img/pix.png`,
 };
 
 const THEME_STORAGE_KEY = "apmei-theme";
@@ -24,7 +26,6 @@ document.addEventListener("DOMContentLoaded", () => {
   injectLiquidGlassFilter();
   setupThemeToggle();
   setupPageTransitions();
-  setupSpecularHover();
   setupGiftCards();
   setupImageFallbacks();
   setupPixModal();
@@ -167,23 +168,6 @@ function setupPageTransitions() {
     setTimeout(() => {
       window.location.href = href;
     }, 220);
-  });
-}
-
-/* ----------------------------------------------------------------------------
-   3. Brilho especular que acompanha o mouse em cards e botões
-   ---------------------------------------------------------------------------- */
-function setupSpecularHover() {
-  const surfaces = document.querySelectorAll(".specular-surface");
-  surfaces.forEach((el) => {
-    el.addEventListener("pointermove", (e) => {
-      if (e.pointerType !== "mouse") return;
-      const rect = el.getBoundingClientRect();
-      const x = ((e.clientX - rect.left) / rect.width) * 100;
-      const y = ((e.clientY - rect.top) / rect.height) * 100;
-      el.style.setProperty("--mx", `${x.toFixed(1)}%`);
-      el.style.setProperty("--my", `${y.toFixed(1)}%`);
-    });
   });
 }
 

@@ -1,0 +1,30 @@
+<!--
+================================================================================
+  ApMei — EXEMPLO DE BLOCO ESGOTADO (PRESENTEADO / COMPRADO / ADQUIRIDO)
+================================================================================
+  Use este bloco quando um item já tiver sido presenteado, comprado ou adquirido.
+  Copie e substitua o card antigo DENTRO de <section class="gifts-grid"> na
+  página do cômodo desejado dentro da pasta html/.
+
+  O QUE ACONTECE:
+  - Mantém o quadro no cômodo com um carimbo VERMELHO por cima da imagem.
+  - NÃO gira para o Pix ao clicar (bloqueado automaticamente pela classe
+    "gift-card--owned").
+  - Você pode trocar o texto "Presenteado" por "Comprado" ou "Adquirido".
+  - Como as páginas dos cômodos ficam dentro de html/, mantenha "../img/...".
+================================================================================
+-->
+
+
+<article class="gift-card gift-card--owned" data-item="Nome do Item">
+  <div class="gift-card-inner">
+    <div class="gift-face gift-face--front">
+      <div class="gift-image-box">
+        <img src="../img/cozinha10.png" alt="Nome do Item" loading="lazy" />
+        <span class="gift-stamp">Presenteado</span>
+      </div>
+      <h2 class="gift-name">Nome do Item</h2>
+      <span class="gift-owned-badge">Presenteado</span>
+    </div>
+  </div>
+</article>

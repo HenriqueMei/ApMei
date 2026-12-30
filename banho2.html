@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#74c0fc" />
+  <title>ApMei — Banheiro Visita</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb ambient-orb--1"></span>
+    <span class="ambient-orb ambient-orb--2"></span>
+    <span class="ambient-orb ambient-orb--3"></span>
+  </div>
+
+  <a href="index.html" class="floating-home-btn specular-surface" aria-label="Voltar para a página inicial">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M15 18l-6-6 6-6" />
+    </svg>
+    <span>Início</span>
+  </a>
+
+  <main class="site-shell site-shell--room">
+    <header class="room-header liquid-glass specular-surface">
+      <span class="room-badge">ApMei · Social</span>
+      <h1 class="room-title">Banheiro Visita</h1>
+      <p class="room-description">
+        Toque em qualquer item para virar o card e visualizar o QR Code do Pix.
+      </p>
+    </header>
+
+    <section class="gifts-grid" aria-label="Itens do Banheiro Visita">
+      <article class="gift-card" data-item="Chuveiro" data-price="">
+        <div class="gift-card-inner">
+          <div class="gift-face gift-face--front specular-surface">
+            <div class="gift-image-box">
+              <img src="img/2banheiro1.png" alt="Chuveiro" loading="lazy" />
+            </div>
+            <h2 class="gift-name">Chuveiro</h2>
+            <div class="gift-meta">
+              <span class="gift-brand">Marca: A definir</span>
+              <span class="gift-price">Valor: —</span>
+            </div>
+            <button type="button" class="gift-btn">Presentear</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="gift-card" data-item="Exaustor de Banheiro (Inox)" data-price="">
+        <div class="gift-card-inner">
+          <div class="gift-face gift-face--front specular-surface">
+            <div class="gift-image-box">
+              <img src="img/2banheiro2.png" alt="Exaustor de Banheiro Inox" loading="lazy" />
+            </div>
+            <h2 class="gift-name">Exaustor de Banheiro</h2>
+            <p class="gift-models">Inox</p>
+            <div class="gift-meta">
+              <span class="gift-brand">Marca: A definir</span>
+              <span class="gift-price">Valor: —</span>
+            </div>
+            <button type="button" class="gift-btn">Presentear</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- =================================================================
+           BLOCO DE EXEMPLO (COPIE E COLE AQUI PARA ADICIONAR MAIS ITENS)
+           Padrão do Banheiro Visita: img/2banheiro3.png, 2banheiro4.png...
+           =================================================================
+      <article class="gift-card" data-item="Nome do Item" data-price="R$ 000,00">
+        <div class="gift-card-inner">
+          <div class="gift-face gift-face--front specular-surface">
+            <div class="gift-image-box">
+              <img src="img/2banheiro3.png" alt="Nome do Item" loading="lazy" />
+            </div>
+            <h2 class="gift-name">Nome do Item</h2>
+            <div class="gift-meta">
+              <span class="gift-brand">Marca: Exemplo</span>
+              <span class="gift-price">Valor: R$ 000,00</span>
+            </div>
+            <button type="button" class="gift-btn">Presentear</button>
+          </div>
+        </div>
+      </article>
+      -->
+    </section>
+
+    <footer class="site-footer">
+      <p>ApMei · Obrigado por fazer parte deste novo capítulo 💙</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

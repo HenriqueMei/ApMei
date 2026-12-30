@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#74c0fc" />
+  <title>ApMei — Nosso Apartamento</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fundo luminoso animado para dar refração real ao efeito Liquid Glass -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb ambient-orb--1"></span>
+    <span class="ambient-orb ambient-orb--2"></span>
+    <span class="ambient-orb ambient-orb--3"></span>
+  </div>
+
+  <main class="site-shell">
+    <!-- SEÇÃO PRINCIPAL: Cartões Botões (Complementos do AP & Gatos) + Texto de Boas-Vindas -->
+    <section class="hero-panel liquid-glass specular-surface" aria-label="Apresentação do apartamento e atalhos principais">
+      <div class="hero-shortcut-grid">
+        <a href="complementos.html" class="hero-shortcut-card specular-surface" aria-label="Abrir Complementos do AP">
+          <span class="hero-shortcut-icon" aria-hidden="true">✦</span>
+          <span class="hero-shortcut-title">Complementos do AP</span>
+          <span class="hero-shortcut-sub">Smart, confortos e casa</span>
+        </a>
+
+        <a href="gatos.html" class="hero-shortcut-card hero-shortcut-card--cats specular-surface" aria-label="Abrir lista para Gatos">
+          <span class="hero-shortcut-icon" aria-hidden="true">🐾</span>
+          <span class="hero-shortcut-title">Gatos</span>
+          <span class="hero-shortcut-sub">Nichos, arranhadores e mimos</span>
+        </a>
+      </div>
+
+      <div class="hero-content">
+        <span class="hero-eyebrow">ApMei · Chá de Casa Nova</span>
+        <h1 class="hero-title">Bem-vindo ao ApMei</h1>
+
+        <!-- ===============================================================
+             EDITE AQUI O SEU TEXTO DE BOAS-VINDAS
+             =============================================================== -->
+        <p class="hero-text">
+          [Escreva aqui o seu texto de apresentação!] Conte um pouquinho sobre
+          este novo capítulo, agradeça a visita de quem chegou até aqui e
+          convide todos a explorarem cada cantinho do apartamento na planta
+          logo abaixo ou nos cartões ao lado.
+        </p>
+
+        <a href="#planta" class="hero-cta specular-surface">
+          <span>Explorar a planta</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M5 12l7 7 7-7" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- SEÇÃO DA PLANTA INTERATIVA -->
+    <section id="planta" class="floorplan-section liquid-glass specular-surface" aria-label="Planta interativa do apartamento">
+      <header class="section-header">
+        <h2 class="section-title">Explore cada cômodo</h2>
+        <p class="section-subtitle">
+          Toque ou clique no ambiente desejado para abrir a lista de itens e presentear via Pix.
+        </p>
+      </header>
+
+      <div class="floorplan-stage">
+        <div class="floorplan-inner">
+          <img
+            src="img/planta.png"
+            alt="Planta baixa do apartamento ApMei com botões interativos"
+            class="floorplan-img"
+            width="1024"
+            height="727"
+          />
+
+          <!-- Botões Liquid Glass posicionados exatamente sobre cada cômodo -->
+          <a href="banho1.html" class="room-hotspot room-hotspot--compact specular-surface" style="--x: 14.0%; --y: 54.5%;" aria-label="Abrir Banheiro Mei">
+            Banho Mei
+          </a>
+
+          <a href="banho2.html" class="room-hotspot room-hotspot--compact specular-surface" style="--x: 43.2%; --y: 26.0%;" aria-label="Abrir Banheiro Visita">
+            Banho Visita
+          </a>
+
+          <a href="quarto1.html" class="room-hotspot specular-surface" style="--x: 18.8%; --y: 76.0%;" aria-label="Abrir Quarto Mei">
+            Quarto Mei
+          </a>
+
+          <a href="quarto2.html" class="room-hotspot specular-surface" style="--x: 45.2%; --y: 74.5%;" aria-label="Abrir Quarto Visita">
+            Quarto Visita
+          </a>
+
+          <a href="sala.html" class="room-hotspot specular-surface" style="--x: 68.5%; --y: 41.5%;" aria-label="Abrir Sala">
+            Sala
+          </a>
+
+          <a href="cozinha.html" class="room-hotspot specular-surface" style="--x: 88.2%; --y: 49.5%;" aria-label="Abrir Cozinha">
+            Cozinha
+          </a>
+
+          <a href="varanda.html" class="room-hotspot specular-surface" style="--x: 76.2%; --y: 80.6%;" aria-label="Abrir Varanda">
+            Varanda
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>ApMei · Feito com carinho para celebrar o nosso novo lar 💙</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
